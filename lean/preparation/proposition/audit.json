@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "With at most one good in a bundle the minimum rule forces an empty remainder, equivalent to the impossibility of witnessing envy by two distinct goods.",
+      "clause": "source-claim",
+      "conclusion": "The conclusion requires a complete assignment with the two-good guarantee alone. No simultaneous one-good condition or time bound is added.",
+      "definitions": "The universal removal condition specializes to two goods. In the cited article envy requires a strict improvement after removing two distinct goods.",
+      "dependencies": "For the two-agent partition the last item placed in the heavier bundle is a least item there and bounds the imbalance. Pages 5 and 31 of the cited second edition cover four and three agents, with tie handling on page 36.",
+      "hypotheses": "Nonnegative additive values satisfy cancellation by subtracting the common disjoint summand. The cited result allows the broader cancelable class.",
+      "nonvacuity": "One agent can take everything. For two, partition by the first agent using decreasing values placed into a lighter bundle, and let the second choose first.",
+      "quantifiers": "All positive agent counts through four and every finite number of goods enter the target, with no restriction on how many distinct values occur.",
+      "scope_and_credit": "The written proof is attributed to the cited article rather than the conclusion paragraph. The title page and theorem numbers agree and the translation preserves the smaller domain.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "ac81c15c0478662b63871fb02f0f2401cc3ba5d2a0d09b6329479d6a105697f4",
+  "repository": "lean4human/L4H-20261222-082522-9CBB-EnvyFreeUpToAnyTwoGoodsForAtMostFourAgents",
+  "reviewer_operation": "site-review-fw7OAxVzt_UfCnz2730lKT_dfxA4BTymhMb729_n2Sg",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "All positive agent counts through four and every finite number of goods enter the target, with no restriction on how many distinct values occur. The universal removal condition specializes to two goods. In the cited article envy requires a strict improvement after removing two distinct goods. Nonnegative additive values satisfy cancellation by subtracting the common disjoint summand. The cited result allows the broader cancelable class. The conclusion requires a complete assignment with the two-good guarantee alone. No simultaneous one-good condition or time bound is added.",
+  "source_digest": "cee7dcf7f65abfb3557e6c7d886212d86d269b3af7136645aef4575a7497b69c",
+  "target_id": "proposition"
+}
