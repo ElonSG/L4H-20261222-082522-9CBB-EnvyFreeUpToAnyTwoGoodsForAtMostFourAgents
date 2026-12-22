@@ -9,5 +9,35 @@
   "harness_revision": "1380b21ebd6fb5b4bdfead5e585487f932178f23",
   "repository": "lean4human/L4H-20261222-082522-9CBB-EnvyFreeUpToAnyTwoGoodsForAtMostFourAgents",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "3faa5ed44b422c7bac4eb2c013f36fbc127dfb974c9460769d959e2b15a7691a",
+      "source": {
+        "revision": "0cd4085760060f6315ddea15cc3316a5d855c099",
+        "path": "README.md",
+        "sha256": "cee7dcf7f65abfb3557e6c7d886212d86d269b3af7136645aef4575a7497b69c",
+        "authors": [
+          "Arash Ashuri",
+          "Vasilis Gkatzelis",
+          "Alkmini Sgouritsa"
+        ],
+        "locator": "Page 24, Section 6, Conclusion, third paragraph, third sentence, allocations envy-free up to any two goods for up to four agents",
+        "prior_credit": "Arash Ashuri, Vasilis Gkatzelis and Alkmini Sgouritsa prove existence for four agents in Theorem 3.1 and for three agents in Theorem 4.1 of their paper, for cancelable valuations, which include nonnegative additive valuations. Their introduction credits Benjamin Plaut and Tim Roughgarden with allocations envy-free up to any good for two agents, which are also envy-free up to any two goods, and a single agent receives every good. Georgios Amanatidis, Anna Korfiati, Spyridon Matiatos and Alexandros A. Voudouris cite the result in Section 6 of the selected edition, and Section 1.2 of the edition credits Hannaneh Akrami, Rojin Rezvan and Masoud Seddighin with existence for restricted additive valuations."
+      },
+      "reading": {
+        "en": {
+          "statement": "Every instance with a set $N$ of $n$ agents, $1\\le n\\le 4$, a finite set $M$ of indivisible goods and nonnegative additive valuations admits a complete allocation that is EF2X, that is, EF$k$X with $k=2$.",
+          "title": "Allocations envy-free up to any two goods for at most four agents with additive valuations",
+          "value": "A proof would formalize the strongest known existence result for envy-freeness up to any two goods with additive valuations, which the edition names as the current limit of knowledge for the open question of the first sentence. A counterexample would contradict the published theorems."
+        },
+        "zh": {
+          "statement": "由 $n$ 个参与者构成的集合 $N$（$1\\le n\\le 4$）、有限的不可分物品集合 $M$ 与非负可加估值构成的每个实例，都存在一个满足 EF2X（即 $k=2$ 时的 EF$k$X）的完全分配。",
+          "title": "至多四个参与者在可加估值下去掉任意两件物品后无嫉妒的分配",
+          "value": "证明将形式化可加估值下去掉任意两件物品无嫉妒的最强已知存在性结果，该版本把它视为第一句开放问题目前的认识边界。反例将与已发表的定理相矛盾。"
+        }
+      }
+    }
+  }
 }
