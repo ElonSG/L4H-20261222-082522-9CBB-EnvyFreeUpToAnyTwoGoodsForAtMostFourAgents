@@ -12,20 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "3faa5ed44b422c7bac4eb2c013f36fbc127dfb974c9460769d959e2b15a7691a",
-      "source": {
-        "revision": "0cd4085760060f6315ddea15cc3316a5d855c099",
-        "path": "README.md",
-        "sha256": "cee7dcf7f65abfb3557e6c7d886212d86d269b3af7136645aef4575a7497b69c",
-        "authors": [
-          "Arash Ashuri",
-          "Vasilis Gkatzelis",
-          "Alkmini Sgouritsa"
-        ],
-        "locator": "Page 24, Section 6, Conclusion, third paragraph, third sentence, allocations envy-free up to any two goods for up to four agents",
-        "prior_credit": "Arash Ashuri, Vasilis Gkatzelis and Alkmini Sgouritsa prove existence for four agents in Theorem 3.1 and for three agents in Theorem 4.1 of their paper, for cancelable valuations, which include nonnegative additive valuations. Their introduction credits Benjamin Plaut and Tim Roughgarden with allocations envy-free up to any good for two agents, which are also envy-free up to any two goods, and a single agent receives every good. Georgios Amanatidis, Anna Korfiati, Spyridon Matiatos and Alexandros A. Voudouris cite the result in Section 6 of the selected edition, and Section 1.2 of the edition credits Hannaneh Akrami, Rojin Rezvan and Masoud Seddighin with existence for restricted additive valuations."
-      },
       "reading": {
         "en": {
           "statement": "Every instance with a set $N$ of $n$ agents, $1\\le n\\le 4$, a finite set $M$ of indivisible goods and nonnegative additive valuations admits a complete allocation that is EF2X, that is, EF$k$X with $k=2$.",
@@ -37,7 +23,45 @@
           "title": "至多四个参与者在可加估值下去掉任意两件物品后无嫉妒的分配",
           "value": "证明将形式化可加估值下去掉任意两件物品无嫉妒的最强已知存在性结果，该版本把它视为第一句开放问题目前的认识边界。反例将与已发表的定理相矛盾。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "With one agent the single bundle holds every good and the condition holds trivially. With no goods every bundle is empty. Bundles of one good are compared after removing that good, so they never cause envy.",
+        "correspondence": {
+          "conclusion": "Some map from goods to agents is a complete allocation that is envy-free up to any two goods, or the whole bundle when it has fewer, in the sense of Definition 2.1, where removed goods may have value zero.",
+          "correspondence": "The finite index types for agents and goods stand for the sets of agents and goods, the number of agents ranges from one to four, a map from goods to agents is a complete allocation with possibly empty bundles, and sums of real values give additive valuations. IsEFkX with removal number two is the notion of Definition 2.1 for two removed goods with the factor one; for a bundle of at most one good it compares with the empty set, matching the convention in the cited paper that envy up to two goods needs two distinct goods.",
+          "definitions": "allocBundle sends an allocation, given as a map from goods to agents, and an agent to the set of goods mapped to that agent. goodsValue sums the values of a set of goods for one agent. IsEFkX with removal number two says that for every ordered pair of agents and every subset of the second bundle whose size is the minimum of two and the bundle size, the first agent values her own bundle at least as much as the rest.",
+          "hypotheses": "The number of agents is between one and four, the number of goods is any natural number, and every agent values every good by a nonnegative real number, with bundle values given by sums.",
+          "reviewer": "site-review-fw7OAxVzt_UfCnz2730lKT_dfxA4BTymhMb729_n2Sg",
+          "scope": "Every instance with one to four agents, any finite set of indivisible goods and nonnegative additive valuations.",
+          "source_statement": "Page 24, Section 6, Conclusion, third paragraph, third sentence, allocations envy-free up to any two goods for up to four agents: the existence of EF2X allocations alone is known only for up to four agents"
+        },
+        "dependencies": "Mathlib with file-scope definitions of the bundles of a complete allocation given as a map from goods to agents, the additive value of a set of goods, envy-freeness up to one good, and envy-freeness up to any given number of goods as in Definition 2.1 of the edition.",
+        "domains": "The number of agents is a natural number from one to four, the number of goods is any natural number, and valuations are nonnegative real numbers per agent and good.",
+        "evidence": {
+          "audit_sha256": "19b27d91583e0568a93c9802875e09c09a0989fcb9cad4fbd15bc41163960a04",
+          "owner_pull_request": 1,
+          "proposal_sha256": "ac81c15c0478662b63871fb02f0f2401cc3ba5d2a0d09b6329479d6a105697f4"
+        },
+        "nonvacuity": "The notion is not trivial: in the example of Section 1, with the larger value set to two, giving all three goods to one of two agents with identical values one, two and two leaves the other agent envious after removing any two goods, since one good remains, so some allocations fail it and the claim requires a choice of allocation.",
+        "preparer": "site-publication-0cd4085760060f6315ddea15cc3316a5d855c099",
+        "reviewer": "site-review-fw7OAxVzt_UfCnz2730lKT_dfxA4BTymhMb729_n2Sg",
+        "source_sha256": "cee7dcf7f65abfb3557e6c7d886212d86d269b3af7136645aef4575a7497b69c",
+        "target_digest": "3faa5ed44b422c7bac4eb2c013f36fbc127dfb974c9460769d959e2b15a7691a"
+      },
+      "source": {
+        "authors": [
+          "Arash Ashuri",
+          "Vasilis Gkatzelis",
+          "Alkmini Sgouritsa"
+        ],
+        "locator": "Page 24, Section 6, Conclusion, third paragraph, third sentence, allocations envy-free up to any two goods for up to four agents",
+        "path": "README.md",
+        "prior_credit": "Arash Ashuri, Vasilis Gkatzelis and Alkmini Sgouritsa prove existence for four agents in Theorem 3.1 and for three agents in Theorem 4.1 of their paper, for cancelable valuations, which include nonnegative additive valuations. Their introduction credits Benjamin Plaut and Tim Roughgarden with allocations envy-free up to any good for two agents, which are also envy-free up to any two goods, and a single agent receives every good. Georgios Amanatidis, Anna Korfiati, Spyridon Matiatos and Alexandros A. Voudouris cite the result in Section 6 of the selected edition, and Section 1.2 of the edition credits Hannaneh Akrami, Rojin Rezvan and Masoud Seddighin with existence for restricted additive valuations.",
+        "revision": "0cd4085760060f6315ddea15cc3316a5d855c099",
+        "sha256": "cee7dcf7f65abfb3557e6c7d886212d86d269b3af7136645aef4575a7497b69c"
+      },
+      "state": "ready",
+      "target_digest": "3faa5ed44b422c7bac4eb2c013f36fbc127dfb974c9460769d959e2b15a7691a"
     }
   }
 }
